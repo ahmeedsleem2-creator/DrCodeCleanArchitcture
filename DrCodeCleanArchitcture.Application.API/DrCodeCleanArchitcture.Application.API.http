@@ -1,0 +1,6 @@
+@DrCodeCleanArchitcture.Application.API_HostAddress = http://localhost:5067
+
+GET {{DrCodeCleanArchitcture.Application.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
